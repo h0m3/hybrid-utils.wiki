@@ -1,7 +1,5 @@
 This is the page of the nvvk script
 
-# nvvk
-
 nvvk is a utility that switchs Vulkan driver based on the active card. The active card is detected using OpenGL tool glxinfo. Based on GL active card the vulkan drive is set. This tool was developed after I encounter a problem where you have multiple vulkan drivers and the system cannot determinate which is the correct one. The [solution](https://wiki.archlinux.org/title/Vulkan#Nvidia_-_vulkan_is_not_working_and_can_not_initialize) is to manually specify the ICD profile for Vulkan accourdinly with your card.
 
 Since i have a hybrid laptop with a mux switch I cannot fix the ICD profile on a specific card, then i've developed this script that can change the ICD profile based on the currently active card.
