@@ -1,6 +1,6 @@
 This is the page of the mux-icon script
 
-mux-icon is a utility that shows a notification icon on your system tray with the vendor of the graphics card thats currently active on your system. The card is detected using OpenGL tool glxinfo. This tool was developed to allow users of computers / laptops with mux switches to know visually which graphics card is beign used and avoid for instance battery drain by accident.
+mux-icon is a utility that shows a notification icon on your system tray with the vendor of the graphics card thats currently active on your system. The card is detected using OpenGL tool glxinfo. This tool was developed to allow users of computers / laptops with mux switches to know visually which graphics card is beign used and avoid problems like battery drain by accident.
 
 ## Dependencies
 
@@ -22,13 +22,9 @@ A [.desktop file](https://github.com/h0m3/hybrid-utils/blob/main/mux-icon.deskto
 
 Just call `mux-icon` on a desktop terminal emulator and the icon should appear on your system tray
 
-## AMD and NVIDIA
+## AMD, NVIDIA and Intel
 
-Currently AMD and NVIDIA cards are supported.
-
-## Intel
-
-Currently I'm working in adding support for intel graphics but its not ready
+Currently AMD, NVIDIA and Intel cards are supported.
 
 ## nouveau
 
