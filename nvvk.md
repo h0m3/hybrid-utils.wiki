@@ -29,9 +29,9 @@ Just add `nvvk` at the front of the Vulkan application you wanna run. eg. `nvvk 
 
 ## Forcing a GPU
 
-You can force a specific GPU by passing `--nvidia` or `--amd` as an nvvk option, this will ignore the auto detection and force Vulkan drivers for that specific card.
+You can force a specific GPU by passing `--nvidia`, `--amd` or `--intel` as an nvvk option, this will ignore the auto detection and force Vulkan drivers for that specific card.
 
-This proven handy since the Vulkan autodetection tends to use an arbitrary card when both are present. You can force using your AMD or nvidia card. This should work even without [optimus](https://www.bumblebee-project.org/) installed, you only need both integrated and dedicated drivers and cards recognized.
+This proven handy since the Vulkan autodetection tends to use an arbitrary card when both are present. You can force using your AMD, Intel or nvidia card. This should work even without [optimus](https://www.bumblebee-project.org/) installed, you only need both integrated and dedicated drivers and cards recognized.
 
 You still need `glxinfo` installed.
 
@@ -52,19 +52,17 @@ filename | driver
 `nvidia_icd.json` | nvidia proprietary
 `radeon_icd.i686.json` | RADV / vulkan-radeon 32 bits
 `radeon_icd.x86_64.json` | RADV / vulkan-radeon 64 bits
+`intel_icd.i686.json` | Intel / Mesa Vulkan 32 bits
+`intel_icd.x86_64.json` | Intel / Mesa Vulkan 64 bits
 
 ## DISABLE_LAYER_AMD_SWITCHABLE_GRAPHICS_1
 
 `DISABLE_LAYER_AMD_SWITCHABLE_GRAPHICS_1` is always set to 1 to enforce the right driver trough `VK_ICD_FILENAMES`. If this option become a problem it will have a custom argument to disable it on future
 
-## Intel driver
-
-Im working to add Intel graphics support, for now only AMD and NVIDIA cards are supported
-
 ## nouveau driver
 
-I dont know if nouveau has support to vulkan, and i dont need nouveau working so for now there wont be a nouveau support unless needed
+I dont know if nouveau has support to vulkan, for now there wont be a nouveau support unless needed
 
 ## Software Vulkan, lavapipe
 
-This falls in the same situation as nouveau, since i dont need this support right now i didn't added to the platform, but it may be a future addition
+This falls in the same situation as nouveau, it may be a future addition if necessary
